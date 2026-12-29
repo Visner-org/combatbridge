@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The damage meter's own pictures, drawn by packaging/meter_bars.py. The ends keep their shape; the middle stretches. -->
+<Sprites>
+    <Sprite Name="BarGroove" Cycle="1">
+        <Frame Texture="MeterBars.tga" x0="0" x1="8" x2="24" x3="24" x4="24" x5="32" y0="0" y1="10" y2="12" y3="12" y4="12" y5="22" Stretchy="1" HotspotX="0" HotspotY="0" Duration="1.000" StartColor="white" EndColor="white"/>
+    </Sprite>
+    <Sprite Name="BarFill" Cycle="1">
+        <Frame Texture="MeterBars.tga" x0="0" x1="8" x2="24" x3="24" x4="24" x5="32" y0="32" y1="41" y2="43" y3="43" y4="43" y5="52" Stretchy="1" HotspotX="0" HotspotY="0" Duration="1.000" StartColor="white" EndColor="white"/>
+    </Sprite>
+    <Sprite Name="BarShine" Cycle="1">
+        <Frame Texture="MeterBars.tga" x0="0" x1="8" x2="24" x3="24" x4="24" x5="32" y0="64" y1="73" y2="75" y3="75" y4="75" y5="84" Stretchy="1" HotspotX="0" HotspotY="0" Duration="1.000" StartColor="white" EndColor="white"/>
+    </Sprite>
+    <Sprite Name="MenuIcon" Cycle="1">
+        <Frame Texture="MeterBars.tga" x0="0" x1="0" x2="32" x3="32" x4="32" x5="32" y0="96" y1="96" y2="128" y3="128" y4="128" y5="128" Stretchy="1" HotspotX="0" HotspotY="0" Duration="1.000" StartColor="white" EndColor="white"/>
+    </Sprite>
+</Sprites>
