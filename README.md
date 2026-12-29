@@ -3,7 +3,7 @@
 A damage meter for WildStar. A small window shows damage, healing, damage taken, armor broken and your top skills, for
 you and your group.
 
-![The damage tab](docs/meter.png) ![The skills tab](docs/skills.png)
+![The damage tab](docs/meter.png) ![The skills tab](docs/skills.png) ![The armor tab](docs/armor.png)
 
 It's new, and has only been tried on the Bezgelor server so far. It's made for fan-run servers, so check that yours allows add-ons.
 
