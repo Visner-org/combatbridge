@@ -3,6 +3,8 @@
 A damage and threat meter for WildStar. Damage, healing, threat and more, in small windows you put where you like.
 It all stays in the game.
 
+![A threat window snapped above a damage window](docs/windows.png)
+
 It's new and has only been tried on the Bezgelor server. Group features haven't had much testing yet. It's made for
 fan-run servers, so check that yours allows add-ons.
 
