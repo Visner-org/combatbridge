@@ -13,4 +13,19 @@
     <Sprite Name="MenuIcon" Cycle="1">
         <Frame Texture="MeterBars.tga" x0="0" x1="0" x2="32" x3="32" x4="32" x5="32" y0="96" y1="96" y2="128" y3="128" y4="128" y5="128" Stretchy="1" HotspotX="0" HotspotY="0" Duration="1.000" StartColor="white" EndColor="white"/>
     </Sprite>
+    <Sprite Name="IconGear" Cycle="1">
+        <Frame Texture="MeterButtons.tga" x0="0" x1="0" x2="32" x3="32" x4="32" x5="32" y0="0" y1="0" y2="32" y3="32" y4="32" y5="32" Stretchy="1" HotspotX="0" HotspotY="0" Duration="1.000" StartColor="white" EndColor="white"/>
+    </Sprite>
+    <Sprite Name="IconReset" Cycle="1">
+        <Frame Texture="MeterButtons.tga" x0="0" x1="0" x2="32" x3="32" x4="32" x5="32" y0="32" y1="32" y2="64" y3="64" y4="64" y5="64" Stretchy="1" HotspotX="0" HotspotY="0" Duration="1.000" StartColor="white" EndColor="white"/>
+    </Sprite>
+    <Sprite Name="IconSpeaker" Cycle="1">
+        <Frame Texture="MeterButtons.tga" x0="0" x1="0" x2="32" x3="32" x4="32" x5="32" y0="64" y1="64" y2="96" y3="96" y4="96" y5="96" Stretchy="1" HotspotX="0" HotspotY="0" Duration="1.000" StartColor="white" EndColor="white"/>
+    </Sprite>
+    <Sprite Name="IconLocked" Cycle="1">
+        <Frame Texture="MeterButtons.tga" x0="0" x1="0" x2="32" x3="32" x4="32" x5="32" y0="96" y1="96" y2="128" y3="128" y4="128" y5="128" Stretchy="1" HotspotX="0" HotspotY="0" Duration="1.000" StartColor="white" EndColor="white"/>
+    </Sprite>
+    <Sprite Name="IconUnlocked" Cycle="1">
+        <Frame Texture="MeterButtons.tga" x0="0" x1="0" x2="32" x3="32" x4="32" x5="32" y0="128" y1="128" y2="160" y3="160" y4="160" y5="160" Stretchy="1" HotspotX="0" HotspotY="0" Duration="1.000" StartColor="white" EndColor="white"/>
+    </Sprite>
 </Sprites>
