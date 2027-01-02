@@ -9,7 +9,7 @@ require "CombatFloater"
 
 local CombatBridge = {}
 
-local VERSION = "0.2.0" -- also in toc.xml and backend/__init__.py
+local VERSION = "0.2.1" -- also in toc.xml and backend/__init__.py
 -- A line only you see. Print() would show it red, as [Debug]; the game's own replies are light blue
 local function say(text)
     local ok = ChatSystemLib and ChatSystemLib.ChatChannel_Command and pcall(function()
@@ -332,7 +332,7 @@ function CombatBridge:InitMeterUI()
 end
 
 function CombatBridge:NewMeterWindow(saved)
-    local wnd = Apollo.LoadForm(self.xmlDoc, "MeterForm", nil, self)
+    local wnd = Apollo.LoadForm(self.xmlDoc, "MeterForm", "FixedHudStratum", self)   -- under the game's own windows
     if not wnd then return end
     local win = { wnd = wnd, mode = METER_MODES[saved.mode] and saved.mode or "dps", rows = {} }
     if saved.offsets then wnd:SetAnchorOffsets(unpack(saved.offsets)) end
@@ -456,7 +456,6 @@ end
 function CombatBridge:OnMeterRowUp(wndHandler, wndControl, eMouseButton)
     local data = wndHandler:GetData()
     local win = data.win
-    if eMouseButton == GameLib.CodeEnumInputMouse.Right then return self:OnMeterMouseUp(win.wnd, win.wnd, eMouseButton) end
     if eMouseButton ~= GameLib.CodeEnumInputMouse.Left then return end
     if win.unit then
         win.unit = nil
@@ -654,7 +653,7 @@ function CombatBridge:HideMeter()
     say("[CombatBridge] Meter hidden. To show it again, click CombatBridge in the game's main menu or type /cb meter.")
 end
 
--- Locked: can't be dragged or resized. Buttons and the right-click menu still work.
+-- Locked: can't be dragged or resized. Buttons still work.
 function CombatBridge:SetMeterLocked(win, locked)
     win.locked = locked
     win.wnd:SetStyle("Moveable", not locked)
@@ -732,15 +731,6 @@ function CombatBridge:OnMeterMenuItem(wndHandler, wndControl)
     if line[3] then self:FillMeterMenu(self.fnMenuLines) end
 end
 
-function CombatBridge:OnMeterMouseUp(wndHandler, wndControl, eMouseButton)
-    if eMouseButton ~= GameLib.CodeEnumInputMouse.Right then return end
-    -- A right-click in a fight is meant for the game; the gear still opens the menu
-    local player = GameLib.GetPlayerUnit()
-    if player and player:IsInCombat() then return end
-    self.tMenuWindow = self:WindowOf(wndHandler)
-    self:OpenMeterMenu(self.OptionLines)
-end
-
 function CombatBridge:OnMeterMenuBtn(wndHandler)
     self.tMenuWindow = self:WindowOf(wndHandler)
     self:OpenMeterMenu(self.OptionLines)
@@ -751,7 +741,7 @@ function CombatBridge:OnMeterReportBtn(wndHandler)
     self:OpenMeterMenu(self.ReportLines)
 end
 
--- The gear (and right-click) menu: what the window shows, and the windows themselves
+-- The gear menu: what the window shows, and the windows themselves
 function CombatBridge:OptionLines()
     local win = self.tMenuWindow or self.tWindows[1]
     local lines = {}

@@ -35,7 +35,7 @@ Drag the top or bottom to move it. Drag an edge to resize it. The buttons at the
 
 - **Padlock** locks the window where it is.
 - **Gear** picks what the window shows. It also has past fights, **Fit 5 bars**, new window, close window and
-  more options. A right-click does the same outside combat.
+  more options.
 - **X** starts a new fight. The old one is kept in past fights.
 - **Speaker** posts what the window shows to guild chat, group chat or players nearby. It asks before posting.
 

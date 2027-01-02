@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Addon Name="CombatBridge" Version="0.2.0" APIVersion="16" Author="Visner-org" Description="A damage meter. Type /cb.">
+<Addon Name="CombatBridge" Version="0.2.1" APIVersion="16" Author="Visner-org" Description="A damage meter. Type /cb.">
     <Script Name="CombatBridge.lua"/>
     <Form Name="CombatBridge.xml"/>
 </Addon>
